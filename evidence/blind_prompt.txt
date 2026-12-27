@@ -1,0 +1,6 @@
+Read the file Statement.lean in the current directory. Do not search the web, do not open any other file, and do not edit anything.
+It contains Lean 4 definitions and five theorem statements whose proofs are left out.
+1. Translate each definition and each theorem into plain mathematical English, keeping every quantifier, every type, every strict or non-strict inequality, and the exact form of the time windows. Write as if the reader cannot see the Lean code.
+2. Say which real-world or literature problem this seems to formalize, and state in one sentence what the first theorem would settle there.
+3. List every way in which the Lean statements could be weaker, stronger, vacuous or otherwise different from what a reader would expect: junk values, k = 0, zero or negative speeds, negative length, time running over all real numbers, half-open windows, whether a schedule could cheat. For each, say whether it matters.
+Answer in English, at most 900 words.

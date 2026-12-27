@@ -1,0 +1,147 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+
+version: "v0.4"
+
+project:
+  name: "fence-patrolling-four"
+  description: >-
+    The partition strategy for patrolling a fence is optimal for all speeds if and only if there are at most
+    three agents. The positive part is the theorem of Kawamura and Kobayashi (three agents) and Czyzowicz et
+    al. (two agents), proved again. The negative part for four and five agents, which they left open, comes
+    from an explicit schedule: speeds 3, 3, 35, 45 patrol a fence of length 699/16 instead of 43. A separate
+    library, Bound, proves that four agents never patrol more than 81/76 times what the partition strategy gives.
+  authors:
+    - "Artem Miroshnichenko"
+  responsible_maintainers:
+    - "Artem Miroshnichenko"
+  license: "MIT"
+
+sources:
+  - title: "Fence patrolling by mobile agents with distinct speeds"
+    authors: ["Akitoshi Kawamura", "Yusuke Kobayashi"]
+    id: "arXiv:1407.8194; Distributed Computing 28 (2015), 147-154, doi:10.1007/s00446-014-0226-3"
+    type: "article"
+    location: "Section 1 (definition), Section 2 (six agents), Theorems 3 and 4 (two and three agents), Section 4 (open question for four and five agents)"
+    relationship: "independently-proves"
+    note: >-
+      Theorems 3 and 4 and the six-agent example are proved again in Lean, the three-agent case along the case
+      analysis of the paper. The answer for four and five agents is new to the best of our knowledge.
+    author_endorsement: "not-contacted"
+  - title: "Four patrollers can beat splitting the fence (this repository, paper/paper.pdf)"
+    authors: ["Artem Miroshnichenko"]
+    type: "original-proof"
+    location: "Sections 1, 3, 4 and 5"
+    relationship: "formalizes"
+    author_endorsement: "participated"
+
+related_formalizations: []
+
+classification:
+  arxiv: ["cs.DM", "cs.DC", "cs.MA"]
+  msc2020: ["90B35", "68W15", "68V20"]
+
+status:
+  scope: "Complete for the stated theorems. The largest possible gain for four agents is bounded (at most 5/76 of the partition length), not determined."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+  main_results:
+    - declaration: "Patrolling.partition_optimal_iff"
+      file: "lean/Patrolling/Main.lean"
+      sorry_count: 0
+      axioms: ["propext", "Classical.choice", "Quot.sound"]
+      comparator_config: "lean/comparator.json"
+      literature_dependencies: []
+    - declaration: "Patrolling.four_agents_limit"
+      file: "lean/Bound/Main.lean"
+      sorry_count: 0
+      axioms: ["propext", "Classical.choice", "Quot.sound"]
+      comparator_config: "lean/comparator-bound.json"
+      literature_dependencies: []
+
+automation:
+  methods:
+    - method: "agent"
+      models: ["gpt-6.3-astra"]
+      framework: "Codex"
+      tool_setup: >-
+        Found the first schedule, speeds 1, 1, 2, 4, on 17 December 2026. Proved the upper bound for four agents
+        and the three related theorems of the library Bound, 3 to 17 December 2026.
+    - method: "agent"
+      models: ["claude-opus-5-5", "claude-opus-5-6"]
+      framework: "Claude Code"
+      tool_setup: >-
+        Three-agent theorem in Lean, first lemmas and the proof generator that the library Bound builds on,
+        linear programming search for the larger gain, exact schedule, general
+        checker and final theorems. Every schedule is checked in Lean by kernel evaluation
+        (decide +kernel); the search programs are untrusted generators.
+      prompting_notes: "Problem, goals and acceptance checks set by Artem Miroshnichenko."
+    - method: "agent"
+      models: ["claude-fable-5-2"]
+      framework: "Claude Code"
+      tool_setup: "Independent review of the mathematics of Theorem 1, the Lean statements and the text, repeated until a clean pass."
+    - method: "agent"
+      models: ["gpt-6.3-astra"]
+      framework: "Codex"
+      tool_setup: "Blind back-translation of the Lean statements, and an exact check of the schedule written from Table 1 of the paper alone."
+
+fidelity:
+  divergences: >-
+    Positions are functions on all real times, while visits are required only from time 0 on. A forward
+    schedule extends to negative times by standing still. Speeds may be zero; negative speeds are impossible.
+    For k = 0 the bound holds trivially. Agents may wait, meet and pass each other, as in the source.
+
+review:
+  status: "agent-reviewed"
+  reviewers:
+    - "Claude Fable 5.2 (mathematics of the schedule and of Theorem 1, Lean statements of both libraries, literature, paper; it did not read the proof of the library Bound)"
+    - "GPT 6.3 Astra (blind reading of the statements in new sessions, recheck of the schedule). It also proved the library Bound"
+  notes: "No human referee has checked the proof, the statements or the paper. The record is in evidence/README.md."
+
+alignment:
+  namespace: "Patrolling"
+  statements:
+    - source: "Paper, Theorem 1, first sentence"
+      lean: "Patrolling.partition_optimal_iff"
+      module: "lean/Patrolling/Main.lean"
+      status: "proved"
+    - source: "Paper, Theorem 1, second sentence"
+      lean: "Patrolling.distinct_speeds"
+      module: "lean/Patrolling/Main.lean"
+      status: "proved"
+    - source: "Paper, Sections 1 and 3, the schedule for speeds 3, 3, 35, 45"
+      lean: "Patrolling.four_agents_strong"
+      module: "lean/Patrolling/Main.lean"
+      status: "proved"
+    - source: "Paper, Section 7, the schedule for speeds 1, 1, 2, 4"
+      lean: "Patrolling.four_agents_simple"
+      module: "lean/Patrolling/Main.lean"
+      status: "proved"
+    - source: "Paper, Theorem 2, part 1"
+      lean: "Patrolling.four_agents_limit"
+      module: "lean/Bound/Main.lean"
+      status: "proved"
+    - source: "Paper, Theorem 2, part 2"
+      lean: "Patrolling.four_agents_lead"
+      module: "lean/Bound/Main.lean"
+      status: "proved"
+    - source: "Paper, Theorem 2, part 3"
+      lean: "Patrolling.four_agents_three_equal_speeds"
+      module: "lean/Bound/Main.lean"
+      status: "proved"
+    - source: "Paper, Theorem 2, part 4"
+      lean: "Patrolling.four_agents_slow"
+      module: "lean/Bound/Main.lean"
+      status: "proved"
+    - source: "Paper, abstract, splitting guards half the total speed"
+      lean: "Patrolling.partition_attains"
+      module: "lean/Patrolling/Extend.lean"
+      status: "proved"
+    - source: "Kawamura and Kobayashi, Theorem 4 (three agents)"
+      lean: "Patrolling.three_agents_all"
+      module: "lean/Patrolling/ThreeAgents.lean"
+      status: "proved"
+    - source: "Kawamura and Kobayashi, Section 2 (six agents, scaled by 6)"
+      lean: "Patrolling.six_agents_known"
+      module: "lean/Patrolling/Main.lean"
+      status: "proved"

@@ -1,0 +1,12 @@
+{
+  "challenge_module": "ChallengeBound",
+  "solution_module": "SolutionBound",
+  "theorem_names": [
+    "Patrolling.four_agents_limit",
+    "Patrolling.four_agents_lead",
+    "Patrolling.four_agents_three_equal_speeds",
+    "Patrolling.four_agents_slow"
+  ],
+  "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"],
+  "external_kernels": {"nanoda": ["nanoda_bin"]}
+}

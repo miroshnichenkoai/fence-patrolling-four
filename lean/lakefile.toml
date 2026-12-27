@@ -1,0 +1,31 @@
+name = "fence-patrolling-four"
+version = "0.1.0"
+defaultTargets = ["Patrolling"]
+allowNonModules = true
+
+[leanOptions]
+relaxedAutoImplicit = false
+maxSynthPendingDepth = 3
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.37.0-rc1"
+
+[[lean_lib]]
+name = "Patrolling"
+
+[[lean_lib]]
+name = "Challenge"
+
+[[lean_lib]]
+name = "Solution"
+
+[[lean_lib]]
+name = "Bound"
+
+[[lean_lib]]
+name = "ChallengeBound"
+
+[[lean_lib]]
+name = "SolutionBound"

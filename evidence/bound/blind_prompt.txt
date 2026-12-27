@@ -1,0 +1,6 @@
+Read the file Statement.lean in the current directory. Do not search the web, do not open any other file, and do not edit anything.
+It contains Lean 4 definitions and four theorem statements whose proofs are left out.
+1. Translate each definition and each theorem into plain mathematical English, keeping every quantifier, every type, every strict or non-strict inequality, and the exact form of the time windows. Write as if the reader cannot see the Lean code.
+2. For each theorem say in one sentence what it means for a team of four agents guarding a fence, compared with giving each agent its own stretch. For the second theorem say exactly what follows about the fastest and the second fastest agent, and what follows if they are equally fast.
+3. List every way in which the Lean statements could be weaker, stronger, vacuous or otherwise different from what a reader would expect: junk values, zero or negative speeds, negative length, natural-number or integer division in constants such as 81 / 76, time running over all real numbers, half-open windows, whether a schedule could cheat. For each, say whether it matters.
+Answer in English, at most 900 words.

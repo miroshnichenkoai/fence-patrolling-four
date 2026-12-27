@@ -1,0 +1,12 @@
+23:19:53 build wall 60.79 s, max rss 4567784 KB, exit 0 
+23:19:55 axioms wall 1.94 s, max rss 4095952 KB, exit 0 
+23:19:58 leanchecker_Model wall 5.21 s, max rss 3284100 KB, exit 0 
+23:20:03 leanchecker_SingleAgentHorizon wall 4.98 s, max rss 3534500 KB, exit 0 
+23:20:08 leanchecker_Tools wall 5.35 s, max rss 3397872 KB, exit 0 
+23:20:14 leanchecker_ThreeAgents wall 5.28 s, max rss 3408656 KB, exit 0 
+23:20:19 leanchecker_Checker wall 5.12 s, max rss 3369304 KB, exit 0 
+23:20:21 comparator wall 28.49 s, max rss 270380 KB, exit 0 
+23:20:24 leanchecker_Tables wall 5.20 s, max rss 3413892 KB, exit 0 
+23:20:29 leanchecker_Extend wall 4.88 s, max rss 3364128 KB, exit 0 
+23:20:34 leanchecker_Main wall 4.99 s, max rss 3381304 KB, exit 0 
+23:20:34 done

@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use this result, please cite this repository and the paper of Kawamura and Kobayashi that posed the question."
+type: software
+title: "Four patrollers can beat splitting the fence"
+authors:
+  - family-names: Miroshnichenko
+    given-names: Artem
+repository-code: "https://github.com/miroshnichenkoai/fence-patrolling-four"
+license: MIT
+date-released: "2026-12-27"
+keywords:
+  - fence patrolling
+  - mobile agents
+  - idle time
+  - counterexample
+  - Lean 4
+abstract: >-
+  Four agents with top speeds 3, 3, 35 and 45 can patrol a fence of length 43.6875 so that every point is
+  visited in every unit of time. Splitting the fence into stretches proportional to speed gives 43. Together
+  with the theorem of Kawamura and Kobayashi for three agents this shows that splitting is optimal for all
+  speeds exactly when there are at most three agents. Four agents never guard more than 81/76 times what
+  splitting gives. Both statements are proved in Lean 4 with Mathlib.
+references:
+  - type: article
+    title: "Fence patrolling by mobile agents with distinct speeds"
+    authors:
+      - family-names: Kawamura
+        given-names: Akitoshi
+      - family-names: Kobayashi
+        given-names: Yusuke
+    year: 2015
+    doi: "10.1007/s00446-014-0226-3"
+    url: "https://arxiv.org/abs/1407.8194"

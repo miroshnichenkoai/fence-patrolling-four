@@ -1,0 +1,10 @@
+four-strong.json: one agent runs 1/100 late
+agent A: longest idle time 101/100
+agent B: longest idle time 101/100
+agent C: longest idle time 101/100
+agent D: longest idle time 101/100
+four-strong.json: one agent runs -1/100 late
+agent A: longest idle time 101/100
+agent B: longest idle time 101/100
+agent C: longest idle time 101/100
+agent D: longest idle time 101/100

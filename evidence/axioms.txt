@@ -1,0 +1,8 @@
+'Patrolling.partition_optimal_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Patrolling.partition_attains' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Patrolling.four_agents_strong' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Patrolling.four_agents_simple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Patrolling.distinct_speeds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Patrolling.six_agents_known' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Patrolling.Plan.sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Patrolling.three_agents_all' depends on axioms: [propext, Classical.choice, Quot.sound]

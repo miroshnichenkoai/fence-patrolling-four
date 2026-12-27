@@ -1,0 +1,152 @@
+year,title,doi,about_patrolling,abstract_in_openalex
+2011,Patrolling with Mobile Robots,,yes,yes
+2012,Fence Patrolling by Mobile Agents with Distinct Speeds,https://doi.org/10.1007/978-3-642-35261-4_62,yes,no
+2012,Multi-robot repeated boundary coverage under uncertainty,https://doi.org/10.1109/robio.2012.6491290,no,yes
+2012,Observe and Remain Silent (Communication-Less Agent Location Discovery),https://doi.org/10.1007/978-3-642-32589-2_37,no,no
+2012,Position Discovery for a System of Bouncing Robots,https://doi.org/10.1007/978-3-642-33651-5_24,no,no
+2012,Simultaneous Boundary Partitioning and Cameras Synchronization for Optimal Video Surveillance,https://doi.org/10.3182/20120914-2-us-4030.00023,no,no
+2012,The effects of communication and visual range on multi-robot repeated boundary coverage,https://doi.org/10.1109/ssrr.2012.6523872,no,yes
+2013,Dynamic Replanning for Multi-UAV Persistent Surveillance,https://doi.org/10.2514/6.2013-4887,no,yes
+2013,Localization for a System of Colliding Robots,https://doi.org/10.1007/978-3-642-39212-2_45,no,no
+2013,Multi-robot repeated area coverage,https://doi.org/10.1007/s10514-012-9319-7,no,no
+2013,On multi-robot area and boundary coverage,https://doi.org/10.14288/1.0052190,no,yes
+2013,Optimal patrolling of fragmented boundaries,https://doi.org/10.1145/2486159.2486176,yes,yes
+2013,Rendezvous Problem,https://doi.org/10.1007/978-1-4614-6825-7_11,no,no
+2013,Time and Space-Efficient Algorithms for Mobile Agents in an Anonymous Network,,no,yes
+2014,Algorithms for deterministic parallel graph exploration,https://doi.org/10.70675/58e2747az6a79z40dezb604zbcda2fb26d19,no,yes
+2014,Camera Network Coordination for Intruder Detection,https://doi.org/10.1109/tcst.2013.2290708,no,yes
+2014,Computational geometry column 59,https://doi.org/10.1145/2636805.2636822,yes,yes
+2014,Fence patrolling by mobile agents with distinct speeds,https://doi.org/10.1007/s00446-014-0226-3,yes,no
+2014,Localization for a system of colliding robots,https://doi.org/10.1007/s00446-014-0234-3,no,no
+2014,On Fence Patrolling by Mobile Agents,https://doi.org/10.37236/4063,yes,yes
+2014,On the topology of the spaces of coverings,,no,yes
+2014,Patrolling by Robots Equipped with Visibility,https://doi.org/10.1007/978-3-319-09620-9_18,yes,no
+2014,Rendezvous of Heterogeneous Mobile Agents in Edge-Weighted Networks,https://doi.org/10.1007/978-3-319-09620-9_24,no,no
+2014,Swarms of Bouncing Robots,https://doi.org/10.22215/etd/2014-10430,no,yes
+2014,The Beachcombers’ Problem: Walking and Searching with Mobile Robots,https://doi.org/10.1007/978-3-319-09620-9_4,no,no
+2014,The Multiple Unmanned Air Vehicle Persistent Surveillance Problem: A Review,https://doi.org/10.3390/machines2010013,no,yes
+2015,A problem on track runners,,no,yes
+2015,Approximation algorithm for sweep coverage on graph,https://doi.org/10.1016/j.ipl.2015.03.011,no,no
+2015,Beachcombing on Strips and Islands,https://doi.org/10.1007/978-3-319-28472-9_12,no,no
+2015,Chaotic patrol robot with frequency constraints,https://doi.org/10.1109/icrcicn.2015.7434261,yes,yes
+2015,Navigation problems for autonomous robots in distributed environments,https://doi.org/10.17638/02013959,no,yes
+2015,Position discovery for a system of bouncing robots,https://doi.org/10.1016/j.ic.2015.07.005,no,no
+2015,Randomized Rendezvous Algorithms for Agents on a Ring with Different Speeds,https://doi.org/10.1145/2684464.2684468,no,yes
+2015,Rendezvous of heterogeneous mobile agents in edge-weighted networks,https://doi.org/10.1016/j.tcs.2015.05.055,no,no
+2015,Searching with Two-Speed Autonomous Mobile Robots,https://doi.org/10.22215/etd/2015-11117,yes,yes
+2015,Simple Strategies Versus Optimal Schedules in Multi-agent Patrolling,https://doi.org/10.1007/978-3-319-18173-8_19,yes,no
+2015,The Beachcombers' Problem: Walking and searching with mobile robots,https://doi.org/10.1016/j.tcs.2015.09.011,no,no
+2015,The multi-robot forest coverage for weighted terrain1,https://doi.org/10.3233/ais-150352,no,yes
+2015,When Patrolmen Become Corrupted: Monitoring a Graph Using Faulty Mobile Robots,https://doi.org/10.1007/978-3-662-48971-0_30,yes,no
+2016,A design of hybrid feedback stabilization on 1D coverage with topological perspectives,https://doi.org/10.1109/acc.2016.7526477,no,yes
+2016,Coordinated Multi-Agents Patrolling Algorithms,https://doi.org/10.22215/etd/2016-11649,yes,yes
+2016,Distributed partitioning strategies with visual optimization for camera network perimeter patrolling,https://doi.org/10.1109/cdc.2016.7799179,yes,yes
+2016,Engineering Management Models for Urban Security,https://doi.org/10.1109/tem.2016.2634119,yes,yes
+2016,Fast Two-Robot Disk Evacuation with Wireless Communication,https://doi.org/10.1007/978-3-662-53426-7_1,no,no
+2016,Fence Patrolling with Two-speed Robots,https://doi.org/10.5220/0005687102290241,yes,yes
+2016,Linear Search by a Pair of Distinct-Speed Robots,https://doi.org/10.1007/978-3-319-48314-6_13,no,no
+2016,Optimization Problems in Infrastructure Security,https://doi.org/10.1007/978-3-319-30303-1_1,no,no
+2016,Patrolling Trees with Mobile Robots,https://doi.org/10.1007/978-3-319-51966-1_22,yes,no
+2016,The Beachcombers’ Problem: Walking and Searching from an Inner Point of a Line,https://doi.org/10.1007/978-3-319-30000-9_21,no,no
+2016,When Patrolmen Become Corrupted: Monitoring a Graph Using Faulty Mobile Robots,https://doi.org/10.1007/s00453-016-0233-9,yes,no
+2017,Asynchronous Distributed Camera Network Patrolling Under Unreliable Communication,https://doi.org/10.1109/tac.2017.2703926,yes,yes
+2017,Bamboo Garden Trimming Problem (Perpetual Maintenance of Machines with Different Attendance Urgency Factors),https://doi.org/10.1007/978-3-319-51963-0_18,no,no
+2017,Distributed Patrolling with Two-Speed Robots (and an Application to Transportation),https://doi.org/10.1007/978-3-319-53982-9_5,yes,no
+2017,Efficient Delivery with Mobile Agents,https://doi.org/10.3929/ethz-b-000232464,no,yes
+2017,Energy-Efficient Fast Delivery by Mobile Agents,https://doi.org/10.1007/978-3-662-55751-8_8,no,no
+2017,Model Checking of a Mobile Robots Perpetual Exploration Algorithm,https://doi.org/10.1007/978-3-319-57708-1_12,no,no
+2017,Patrolling a Path Connecting a Set of Points with Unbalanced Frequencies of Visits,https://doi.org/10.1007/978-3-319-73117-9_26,yes,no
+2017,Point Sweep Coverage on Path,https://doi.org/10.48550/arxiv.1704.04332,no,yes
+2017,Range-Only-Based Three-Dimensional Circumnavigation of Multiple Moving Targets by a Nonholonomic Mobile Robot,https://doi.org/10.1109/tac.2017.2758843,no,yes
+2018,Approximation algorithms for distance constraint sweep coverage with base stations,https://doi.org/10.1007/s10878-018-0341-3,no,no
+2018,COALITIONAL SKILL GAMES FOR SELF-INTERESTED ROBOTS WITH SVO,https://doi.org/10.2316/journal.206.2018.5.206-0062,no,yes
+2018,Collective Fast Delivery by Energy-Efficient Agents,https://doi.org/10.3929/ethz-b-000295616,no,yes
+2018,Computing the k-resilience of a synchronized multi-robot system,https://doi.org/10.1007/s10878-018-0297-3,no,no
+2018,Control and collective intelligence of multi-agent system,,no,yes
+2018,Group search of the plane with faulty robots,https://doi.org/10.1016/j.tcs.2018.09.029,no,no
+2018,Linear Search by a Pair of Distinct-Speed Robots,https://doi.org/10.1007/s00453-018-0447-0,no,yes
+2018,Mobility Problems in Distributed Search and Combinatorial Games,https://doi.org/10.17638/03028459,no,yes
+2018,Multi-Agent Planning with Cardinality: Towards Autonomous Enforcement of Spectrum Policies,https://doi.org/10.1109/dyspan.2018.8610414,no,yes
+2018,Optimal Strategies for Patrolling Fences,https://doi.org/10.3929/ethz-b-000355049,yes,yes
+2018,Searching with Increasing Speeds,https://doi.org/10.1007/978-3-030-03232-6_9,no,no
+2018,Utility Distribution Strategy of the Task Agents in Coalition Skill Games,https://doi.org/10.3390/a11050064,no,yes
+2019,An Environment for Specifying and Model Checking Mobile Ring Robot Algorithms,https://doi.org/10.1007/978-3-030-34992-9_10,no,no
+2019,Approximation Algorithms for Barrier Sweep Coverage,https://doi.org/10.1142/s0129054119500138,no,yes
+2019,Bamboo Garden Trimming Problem: Priority Schedulings,https://doi.org/10.3390/a12040074,no,yes
+2019,Beachcombing on strips and islands,https://doi.org/10.1016/j.tcs.2019.04.001,no,no
+2019,Fair Hitting Sequence Problem: Scheduling Activities with Varied Frequency Requirements,https://doi.org/10.1007/978-3-030-17402-6_15,no,no
+2019,Gathering and Election by Mobile Robots in a Continuous Cycle,https://doi.org/10.4230/lipics.isaac.2019.8,no,yes
+2019,Optimal Patrolling Trajectory Design for Multi-UAV Wireless Servicing and Battery Swapping,https://doi.org/10.1109/gcwkshps45667.2019.9024535,yes,yes
+2019,Patrolling,https://doi.org/10.1007/978-3-030-11072-7_15,yes,no
+2019,Patrolling on Dynamic Ring Networks,https://doi.org/10.1007/978-3-030-10801-4_13,yes,no
+2019,Priority Scheduling in the Bamboo Garden Trimming Problem,https://doi.org/10.1007/978-3-030-10801-4_12,no,no
+2019,Searching by Heterogeneous Agents,https://doi.org/10.1007/978-3-030-17402-6_17,no,no
+2019,Spectrum Enforcement and Localization Using Autonomous Agents With Cardinality,https://doi.org/10.1109/tccn.2019.2914915,no,yes
+2019,Visiting Infinitely Often the Unit Interval While Minimizing the Idle Time of High Priority Segments,https://doi.org/10.1007/978-3-030-24922-9_30,no,no
+2020,Efficient Algorithms for Coordinated Motion in Shared Spaces,https://doi.org/10.13016/mod9-rbzm,no,yes
+2020,Efficient Communication in Large Multi-robot Networks,https://doi.org/10.1109/icra40945.2020.9196672,no,yes
+2020,Fast two-robot disk evacuation with wireless communication,https://doi.org/10.1016/j.tcs.2020.09.019,no,no
+2020,On the robustness of a synchronized multi-robot system,https://doi.org/10.1007/s10878-020-00533-z,no,no
+2020,Optimal Patrolling of High Priority Segments while Visiting the Unit Interval with a Set of Mobile Robots,https://doi.org/10.1145/3369740.3369773,yes,yes
+2020,Problems on track runners,https://doi.org/10.1016/j.comgeo.2020.101611,no,no
+2020,Processes on Random Graphs and other Random Processes,https://doi.org/10.3929/ethz-b-000410874,no,yes
+2020,Searching by heterogeneous agents,https://doi.org/10.1016/j.jcss.2020.06.008,no,no
+2020,Simple strategies versus optimal schedules in multi-agent patrolling,https://doi.org/10.1016/j.tcs.2020.07.037,yes,yes
+2020,Two Robots Patrolling on a Line: Integer Version and Approximability,https://doi.org/10.1007/978-3-030-48966-3_16,yes,no
+2021,A dynamic extremum seeking scheme for three-player attack-defense with unknown gradient,https://doi.org/10.1016/j.jfranklin.2021.11.035,no,no
+2021,A structured methodology for designing distributed algorithms for mobile entities,https://doi.org/10.1016/j.ins.2021.05.043,no,no
+2021,Approximation Algorithms for Multi-Robot Patrol-Scheduling with Min-Max Latency,https://doi.org/10.1007/978-3-030-66723-8_7,yes,no
+2021,Compacting oblivious agents on dynamic rings,https://doi.org/10.7717/peerj-cs.466,no,yes
+2021,Efficient Algorithms for Max-Weighted Point Sweep Coverage on Lines,https://doi.org/10.3390/s21041457,no,yes
+2021,"Peer Review #1 of ""Compacting oblivious agents on dynamic rings (v0.1)""",https://doi.org/10.7287/peerj-cs.466v0.1/reviews/1,no,no
+2021,"Peer Review #1 of ""Compacting oblivious agents on dynamic rings (v0.2)""",https://doi.org/10.7287/peerj-cs.466v0.2/reviews/1,no,no
+2021,"Peer Review #2 of ""Compacting oblivious agents on dynamic rings (v0.1)""",https://doi.org/10.7287/peerj-cs.466v0.1/reviews/2,no,no
+2021,"Peer Review #2 of ""Compacting oblivious agents on dynamic rings (v0.2)""",https://doi.org/10.7287/peerj-cs.466v0.2/reviews/2,no,no
+2021,Search and Rendezvous by Mobile Robots in Continuous Domains,https://doi.org/10.22215/etd/2021-14519,no,yes
+2021,Solving the Pattern Formation by Mobile Robots With Chirality,https://doi.org/10.1109/access.2021.3089081,no,yes
+2021,Spatial Modeling of Air-ground Monitoring System and Algorithms to Control its Composition and Structure,https://doi.org/10.1109/summa53307.2021.9632239,no,yes
+2021,Worst-case & average-case Efficiency trade-offs for search problems,https://doi.org/10.32920/ryerson.14663754,no,yes
+2022,Optimal patrolling of high priority segments while visiting the unit interval with a set of mobile robots,https://doi.org/10.1016/j.tcs.2022.01.046,yes,yes
+2022,Searching for a Shoreline,https://doi.org/10.32920/19775350,no,yes
+2023,Perpetual maintenance of machines with different urgency requirements,https://doi.org/10.1016/j.jcss.2023.103476,no,no
+2023,Synthesizing Resilient Strategies for Infinite-Horizon Objectives in Multi-Agent Systems,https://doi.org/10.24963/ijcai.2023/20,no,yes
+2023,Teaming behavior in adversarial scenarios,https://doi.org/10.3389/fcteg.2023.1279454,no,yes
+2023,The Fagnano Triangle Patrolling Problem (Extended Abstract),https://doi.org/10.1007/978-3-031-44274-2_13,yes,no
+2023,The Snow Plow Problem: Perpetual Maintenance by Mobile Agents on the Line,https://doi.org/10.1145/3571306.3571396,yes,yes
+2023,Treasure Hunt with Volatile Pheromones,https://doi.org/10.4230/lipics.disc.2023.8,no,yes
+2024,Algorithm for partial sweep coverage on a line,https://doi.org/10.1016/j.dam.2024.08.003,no,no
+2024,Approximation algorithm for min sweep-period sweep cover with distance constraint,https://doi.org/10.1142/s1793830923501100,no,yes
+2024,Arbitrary Pattern Formation on a Continuous Circle by Oblivious Robot Swarm,https://doi.org/10.1145/3631461.3631545,no,yes
+2024,Arbitrary pattern formation on a continuous circle by oblivious robot swarm,https://doi.org/10.1016/j.tcs.2024.114882,no,no
+2024,Decentralized Multi-Agent Search for Moving Targets Using Road Network Gaussian Process Regressions,https://doi.org/10.3390/drones8110606,no,yes
+2024,Defense against smart invaders with swarms of sweeping agents,https://doi.org/10.1016/j.robot.2024.104620,no,no
+2024,Dynamic Decentralized 3D Urban Coverage and Patrol with UAVs,https://doi.org/10.1109/icuas60882.2024.10557066,yes,yes
+2024,Polyamorous Scheduling,https://doi.org/10.4230/lipics.fun.2024.15,no,yes
+2024,Proof of the Density Threshold Conjecture for Pinwheel Scheduling,https://doi.org/10.1073/pnas.2530214123,no,yes
+2025,A Computer-Assisted Proof of the Optimal Density Bound for Pinwheel Covering,https://doi.org/10.4230/lipics.esa.2026.83,no,yes
+2025,Algorithmic Foundations for Social Advancement: Recent Progress on Theory and Practice,https://doi.org/10.1007/978-981-96-0668-9,no,yes
+2025,Design and Assessment of Robust Persistent Drone-Based Circular-Trajectory Surveillance Systems,https://doi.org/10.3390/math13081323,yes,yes
+2025,Hardness and Fixed Parameter Tractability for Pinwheel Scheduling Problems,,no,no
+2025,"Periodic Scheduling Pinwheels, Pareto Surfaces, and Polycules (and Powersort)",https://doi.org/10.17638/03194461,no,yes
+2025,Perpetual Scheduling Under Frequency Constraints,https://doi.org/10.1007/978-981-96-0668-9_23,no,yes
+2025,Perpetual Scheduling with Explorable Uncertainty,https://doi.org/10.1007/978-3-031-92935-9_21,no,no
+2025,Pinwheel Covering,https://doi.org/10.1007/978-3-031-92935-9_12,no,no
+2025,Simple approximation algorithms for Polyamorous Scheduling,https://doi.org/10.1137/1.9781611978315.23,no,yes
+2025,The Fagnano Triangle Patrolling Problem,https://doi.org/10.46298/dmtcs.13421,yes,yes
+2026,A Sharp Density Threshold for Pinwheel Covering with Three Distinct Periods,https://doi.org/10.48550/arxiv.2612.00099,no,yes
+2026,A Simple Computer-Assisted Proof of Sharp Density Bounds for Real-Period Pinwheel Scheduling,https://doi.org/10.48550/arxiv.2611.10624,no,yes
+2026,An Optimal Density Bound for Discretized Point Patrolling,https://doi.org/10.1137/1.9781611978971.105,yes,yes
+2026,Closed curve covering and multiagent TSP ratios,https://doi.org/10.61091/um126-15,no,yes
+2026,Dense Pinwheel Packing Is Strongly NP-Complete,https://doi.org/10.48550/arxiv.2609.20075,no,yes
+2026,Fair hitting sequence problem,https://doi.org/10.1016/j.dam.2026.10.021,no,yes
+2026,Finite Pinwheel Covering,https://doi.org/10.4230/lipics.isaac.2026.45,no,yes
+2026,Hardness and Fixed Parameter Tractability for Pinwheel Scheduling Problems,https://doi.org/10.2139/ssrn.6193154,no,no
+2026,Hardness and fixed parameter tractability for pinwheel scheduling problems,https://doi.org/10.1016/j.tcs.2026.115998,no,no
+2026,Minimizing Worst-Case Weighted Latency for Multi-Robot Persistent Monitoring: Theory and RL-Based Solutions,https://doi.org/10.48550/arxiv.2605.09633,no,yes
+2026,NP-Hardness and a PTAS for the Pinwheel Problem,https://doi.org/10.48550/arxiv.2604.13974,no,yes
+2026,"Pass the Bucket: Efficient, Robust, Local Load Balancing for Teams of Heterogeneous Robots",https://doi.org/10.1109/iros61738.2026.11777462,no,yes
+2026,Patrolling Grids with a Bit of Memory,https://doi.org/10.1007/978-3-032-09970-9_8,yes,no
+2026,Pinwheel Scheduling is PSPACE-Complete,https://doi.org/10.48550/arxiv.2611.34869,no,yes
+2026,Pinwheel Scheduling with Real Periods,https://doi.org/10.1007/978-3-032-17801-5_45,no,no
+2026,Pinwheel Scheduling with Real Periods,https://doi.org/10.46298/dmtcs.17657,no,yes
+2026,Sharp density bounds after compression and an alternative proof of AFTD and Eriksson's four-period result on Jalan's pinwheel covering conjecture,https://doi.org/10.5281/zenodo.25610207,no,yes

@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "Patrolling.partition_optimal_iff",
+    "Patrolling.partition_attains",
+    "Patrolling.four_agents_strong",
+    "Patrolling.four_agents_simple",
+    "Patrolling.distinct_speeds"
+  ],
+  "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"],
+  "external_kernels": {"nanoda": ["nanoda_bin"]}
+}

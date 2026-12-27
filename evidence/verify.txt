@@ -1,0 +1,3 @@
+four-simple.json: speeds 1, 1, 2, 4; longest idle time 1; length 1201/300; partition 4; gain 0.0833%
+four-strong.json: speeds 3, 3, 35, 45; longest idle time 1; length 699/16; partition 43; gain 1.5988%
+six-kawamura-kobayashi.json: speeds 6, 6, 6, 6, 14, 3; longest idle time 1; length 21; partition 41/2; gain 2.4390%

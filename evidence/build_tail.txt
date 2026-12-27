@@ -1,0 +1,5 @@
+✔ [18308/18317] Built Patrolling.ThreeAgents (32s)
+✔ [18310/18317] Built Patrolling.Main (2.5s)
+✔ [18312/18317] Built Patrolling (1.4s)
+✔ [18315/18317] Built Solution (1.6s)
+Build completed successfully (18317 jobs).

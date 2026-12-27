@@ -1,0 +1,28 @@
+A: peak=3, exceeds=False, range=[0, 45/16], outside=False
+B: peak=3, exceeds=False, range=[327/8, 699/16], outside=False
+C: peak=35, exceeds=False, range=[53/40, 675/16], outside=False
+D: peak=45, exceeds=False, range=[0, 699/16], outside=False
+x=0: 8400 ticks
+x=53/40: 7420 ticks
+x=3/2: 5040 ticks
+x=45/16: 8400 ticks
+x=147/8: 8110 ticks
+x=339/16: 8400 ticks
+x=45/2: 8400 ticks
+x=405/16: 8250 ticks
+x=327/8: 8400 ticks
+x=675/16: 5040 ticks
+x=699/16: 8400 ticks
+(0, 53/40): limiting gaps 8400, 8400 ticks
+(53/40, 3/2): limiting gaps 7420, 8400 ticks
+(3/2, 45/16): limiting gaps 8400, 8400 ticks
+(45/16, 147/8): limiting gaps 8400, 8184 ticks
+(147/8, 339/16): limiting gaps 8250, 8400 ticks
+(339/16, 45/2): limiting gaps 8400, 8400 ticks
+(45/2, 405/16): limiting gaps 8400, 8250 ticks
+(405/16, 327/8): limiting gaps 8330, 8400 ticks
+(327/8, 675/16): limiting gaps 8400, 8400 ticks
+(675/16, 699/16): limiting gaps 8400, 8400 ticks
+Supremum: 8400 ticks = 1 time units
+Every half-open unit window covered: True
+Added interval (699/16, 109219/2500] visited: False
